@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChrisAi | Neural Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="ai-status-bar">
+            <span id="network-tag">NEURAL LINK: SECURE</span>
+            <span id="time-tag">00:00:00</span>
+        </div>
+
+        <div class="orb-container" id="orb-trigger" onclick="toggleChrisAi()">
+            <div class="orb-outer"></div>
+            <div class="orb-inner"></div>
+            <div class="orb-core"></div>
+        </div>
+
+        <h1 class="logo">CHRIS<span>AI</span></h1>
+        
+        <div class="display-panel">
+            <p id="ai-output">SYSTEM READY. CLICK THE ORB TO ENGAGE.</p>
+            <div id="transcript-box">Awaiting voice input...</div>
+        </div>
+
+        <div class="controls">
+            <button onclick="changeColor('#00f2ff')">CYAN</button>
+            <button onclick="changeColor('#ff0055')">CRIMSON</button>
+            <button onclick="changeColor('#00ff41')">MATRIX</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
